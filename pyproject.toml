@@ -24,7 +24,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/matthewdeanmartin/tkstatistics"
+Documentation = "https://github.com/matthewdeanmartin/tkstatistics#readme"
+Homepage = "https://matthewdeanmartin.github.io/tkstatistics/"
 Repository = "https://github.com/matthewdeanmartin/tkstatistics"
 Issues = "https://github.com/matthewdeanmartin/tkstatistics/issues"
 Changelog = "https://github.com/matthewdeanmartin/tkstatistics/blob/main/CHANGELOG.md"

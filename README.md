@@ -1,5 +1,7 @@
 # tkstatistics
 
+[Product page](https://matthewdeanmartin.github.io/tkstatistics/)
+
 `tkstatistics` is a small-data statistics desktop application and headless
 runner built with the Python standard library. Its defining workflow is
 pre-registration: a confirmatory analysis must match a committed hypothesis
