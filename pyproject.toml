@@ -6,7 +6,7 @@ authors = [{ name = "Matthew Martin", email = "matthewdeanmartin@gmail.com" }]
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-keywords = ["statistics", "tkinter", "preregistration", "reproducibility"]
+keywords = ["statistics", "data-analysis", "preregistration", "reproducibility"]
 requires-python = ">=3.11"
 dependencies = []
 classifiers = [
