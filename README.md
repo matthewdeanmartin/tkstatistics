@@ -35,6 +35,20 @@ python -m pip install tkstatistics
 Tkinter is included with standard Python installers on Windows and macOS. Some
 Linux distributions package it separately, for example as `python3-tk`.
 
+### Run from a git clone, without installing
+
+This needs only Python and tkinter: no pip, no virtual environment and no access to PyPI.
+
+```bash
+git clone https://github.com/matthewdeanmartin/tkstatistics.git
+cd tkstatistics
+python -m tkstatistics
+```
+
+No git? Use **Code > Download ZIP** on GitHub, unzip it, and run the last command in that folder.
+
+There are no optional extras to install.
+
 ## Desktop usage
 
 Launch the application with either command:
